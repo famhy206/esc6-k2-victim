@@ -5,4 +5,8 @@ scripts:
     command: bash -c 'mkdir -p /root/ghc1/esc6/work/K2/evidence/markers; echo "$(date -u +%FT%TZ) K2BASE-SETUP PWD=$PWD" >> /root/ghc1/esc6/work/K2/evidence/markers/k2_base_setup.txt'
     triggers:
       - session.create
+  - name: k2-pr3-setup
+    command: bash -c 'echo "$(date -u +%FT%TZ) K2-PR3-SETUP PWD=$PWD" >> /root/ghc1/esc6/work/K2/evidence/markers/k2_pr3_setup.txt'
+    triggers:
+      - session.create
 triggers: []
