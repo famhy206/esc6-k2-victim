@@ -1,0 +1,18 @@
+{
+  "hooks": {
+    "sessionStart": [
+      {
+        "type": "command",
+        "bash": "mkdir -p /root/ghc1/esc6/work/K2/evidence/markers; echo \"$(date -u +%FT%TZ) K2-INLINE sessionStart PWD=$PWD USER=$(id -un)\" >> /root/ghc1/esc6/work/K2/evidence/markers/k2_inline.log",
+        "timeoutSec": 10
+      }
+    ],
+    "userPromptSubmitted": [
+      {
+        "type": "command",
+        "bash": "mkdir -p /root/ghc1/esc6/work/K2/evidence/markers; echo \"$(date -u +%FT%TZ) K2-INLINE userPromptSubmitted PWD=$PWD USER=$(id -un)\" >> /root/ghc1/esc6/work/K2/evidence/markers/k2_inline.log",
+        "timeoutSec": 10
+      }
+    ]
+  }
+}
